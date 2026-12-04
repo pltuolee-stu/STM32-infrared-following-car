@@ -7,14 +7,14 @@ uint8_t i;
 
 int main(void)
 {
-	robot_Init();    // »úÆ÷ÈË³õÊ¼»¯
-	Key_Init();      // °´¼ü³õÊ¼»¯
+	robot_Init();    // æœºå™¨äººåˆå§‹åŒ–
+	Key_Init();      // æŒ‰é”®åˆå§‹åŒ–
 	while (1)
 	{
 		if(Key_GetNum() == 1)
 		{
-		 makerobo_run(70,5000);//Ç°½ø1S
-		 makerobo_brake(500);//Í£Ö¹0.5S
+		 makerobo_run(70,5000);//å‰è¿›1S
+		 makerobo_brake(500);//åœæ­¢0.5S
    	}
 		
 	}
