@@ -22,7 +22,19 @@
 | 电源 | 南孚5号干电池 | 为电机与主控供电 |
 
 ## 📌 引脚分配表 (Pinout)
+## 📌 引脚分配表 (Pinout)
 
+| 功能模块 | STM32 引脚 | 外设接口 | 备注 |
+| :--- | :--- | :--- | :--- |
+| 左轮电机 PWM_1 | `PB6` | TIM4_CH1 | 控制左轮速度 1 |
+| 左轮电机 PWM_2 | `PB7` | TIM4_CH2 | 控制左轮速度 2 |
+| 右轮电机 PWM_1 | `PB8` | TIM4_CH3 | 控制右轮速度 1 |
+| 右轮电机 PWM_2 | `PB9` | TIM4_CH4 | 控制右轮速度 2 |
+| 按键 Key | `PA15` | GPIO Input (IPU) | 模式切换 / 启动小车 |
+| LED 指示灯 1 | `PA1` | GPIO Output (PP) | 状态指示 |
+| LED 指示灯 2 | `PA2` | GPIO Output (PP) | 状态指示 |
+| OLED 屏幕 SCL | `PB8` | GPIO Output (OD) | 软件 I2C 模拟时钟线 |
+| OLED 屏幕 SDA | `PB9` | GPIO Output (OD) | 软件 I2C 模拟数据线 |
 
 
 ## 🚀 快速开始 (How to use)
