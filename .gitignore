@@ -1,0 +1,20 @@
+# Keil MDK generated files
+Objects/
+Listings/
+*.uvguix.*
+*.bak
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+*.iex
+*.build_log.htm
+
+# Keep the compiled hex file for others to flash directly
+!Project.hex
