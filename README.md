@@ -5,7 +5,7 @@
 <<div align="center">
   <img src="./images/25eaaf23fe7ba2388914cf8aa5fdf51b.jpg" width="600" alt="STM32红外跟随小车实物图">
   <p><i>图 1：STM32 红外跟随小车实物图</i></p>
-</div>!-- 强烈建议：拍一张你的小车实物图，上传到 Hardware 文件夹，把下面的链接换成你的图片 -->
+
 <!-- ![Car Demo](Hardware/demo.jpg) -->
 
 ## ✨ 功能特性
